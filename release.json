@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "release": "1.3",
+  "target": "termux",
+  "operation": "deploy",
+  "filename": "garcar-android-master.sh",
+  "sha256": "bce24d4d64fab7d9e06396d371385664b9ae4bf5c780a3880b17055cdae45579",
+  "size": 40282
+}
